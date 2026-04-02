@@ -55,7 +55,7 @@ def main():
                 if ast.collides_with(sho):
                     log_event("asteroid_shot")
                     sho.kill()
-                    ast.kill()
+                    ast.split()
         
 
         screen.fill("black")
